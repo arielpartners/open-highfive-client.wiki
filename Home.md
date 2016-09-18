@@ -30,7 +30,7 @@ Setup Azure environments for integration test and UAT
 * Complete round-trip of submitting high fives and updating the feed
 
 ## Technical Debt ##
-* Complete SpecFlow tests and unit tests to cover all features
-* Make sure code coverage incorporates both Specflow and unit tests
-* Improve Pickles report
+* Complete unit and cucumberJS tests and unit tests to cover all features
+* Make sure code coverage incorporates both cucumberJS and unit tests
+* Improve cucumberJS report
 * Combine CucumberJS front-end tests and specflow tests into a unified report
